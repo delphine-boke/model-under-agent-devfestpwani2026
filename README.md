@@ -119,9 +119,19 @@ breaks/           what breaks off the laptop
 kaggle_tpu.ipynb  Kaggle TPU notebook
 colab_tpu.ipynb   Colab TPU notebook
 RESULTS.md        laptop vs GPU vs TPU numbers
+SUMMARY.md        the talk in two minutes
+CHEATSHEET.md     step pattern, PyTorch to JAX, pitfalls
+EXERCISES.md      things to try at home
 ```
 
 ## Data credit
 
 CLINC150: Larson et al., *An Evaluation Dataset for Intent Classification and
 Out-of-Scope Prediction*, EMNLP 2019. https://github.com/clinc/oos-eval
+
+## 6. Take it home
+
+- [SUMMARY.md](SUMMARY.md): the talk in two minutes.
+- [CHEATSHEET.md](CHEATSHEET.md): the step pattern, PyTorch to JAX, pitfalls and fixes.
+- [EXERCISES.md](EXERCISES.md): ten things to try, from five minutes to a weekend.
+
