@@ -97,7 +97,7 @@ To run it on a free or cheap TPU:
 In notebooks, run scripts with `%run`, not `!python`. Only one process can use
 the TPU at a time, and the notebook already holds it.
 
-**Recording:** the TPU run on Colab, [watch it here](to insert once uploaded).
+**Recording:** the TPU run on Colab, [watch it here](https://drive.google.com/file/d/1TlJvwca48BYlYgGua164GaVi0_bLshtW/view?usp=sharing).
 
 **Slides:** there are [here](https://docs.google.com/presentation/d/10U2yerBDIqO7s5HKwGhsDUXbl6rAA3AQVogTiCOtMFA/edit?usp=sharing).
 
