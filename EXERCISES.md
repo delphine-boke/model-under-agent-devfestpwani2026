@@ -10,7 +10,10 @@ Set up first: follow the [README](README.md) until `python train.py` runs.
 ## Warm-up (5–15 minutes)
 
 ### 1. Prove the run is reproducible
-Run `python train.py --repro`, then change `SEED` in `train.py` and run it again.
+Run `python train.py --repro`. It trains three short runs (seed 0, seed 0
+again, seed 1) and checks that the two seed-0 losses match and the seed-1 loss
+doesn't. Then change `SEED` at the top of `train.py`, run `python train.py`
+twice, and compare the epoch losses.
 - **Done when:** you can explain why the same seed always gives the same loss
   to 8 decimal places, and which three keys come from that one seed.
 
@@ -85,4 +88,4 @@ when the router returns `None`.
 
 ---
 
-Did one? Share it with **#DevFestPwani** and tag the repo.
+Did one? Share it with **#DevFestPwani**, **#GDGPWani**, and/or **#DevFest2026**. You may tag the repo.
